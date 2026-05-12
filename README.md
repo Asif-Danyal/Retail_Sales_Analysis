@@ -74,7 +74,12 @@ retail-sales-analysis/
 ---
 
 ## 📊 Sample Charts
-*(Screenshots of key visualizations)*
+## Profit and Profit_Margin by Sub_Category
+![Analysis of Profit and Profit_Margin by Sub_Category](Images/3-Profit_and_Profit_Margin_by_Sub_Category.png)
+## Yearly Sales and Growth
+![Analysis of Yearly Sales and Growth](Images/7B-Yearly_Sales_and_Growth.png)
+## Discount Impact on Profit and and Profit_Margin
+![Analysis of Discount Impact on Profit and and Profit_Margin](Images/8-Discount_Impact_on_Profit_and_Margin.png)
 
 ---
 
